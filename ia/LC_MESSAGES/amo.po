@@ -1551,7 +1551,7 @@ msgstr "Discargar file"
 
 #: src/amo/components/InstallWarning/index.js:77 src/amo/components/PermissionsCard/index.js:140
 msgid "Learn more"
-msgstr "Saper plus"
+msgstr "Pro saper plus"
 
 #: src/amo/components/InstallWarning/index.js:81
 msgid "This add-on is not actively monitored for security by Mozilla. Make sure you trust it before installing."
