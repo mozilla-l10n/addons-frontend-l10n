@@ -270,7 +270,7 @@ msgstr "තව තොරතුරු"
 
 #: src/amo/components/AddonRecommendations/index.js:139
 msgid "Other users with this extension also installed"
-msgstr "මෙම දිගුව තිබෙන අන් අය භාවිත කරන දෑ"
+msgstr "මෙම දිගුව සතු අන් අය භාවිත කරන දේ"
 
 #: src/amo/components/AddonRecommendations/index.js:140
 msgid "Other popular extensions"
@@ -831,7 +831,7 @@ msgid ""
 "Try visiting the page later, as the theme or extension may become available again. Alternatively, you may be able to find what you’re looking for in one of the available "
 "%(extensionStart)sextensions%(extensionEnd)s or %(themeStart)sthemes%(themeEnd)s, or by asking for help on our %(communityStart)scommunity forums%(communityEnd)s."
 msgstr ""
-"පිටුව පසුව බලන්න, තේමාව හෝ දිගුව තිබීමට ඉඩ තිබේ, විකල්පයක් ලෙස, ඔබ සොයන දෑ පවතින %(extensionStart)sදිගු%(extensionEnd)s හෝ %(themeStart)sතේමා%(themeEnd)s අතරින් සොයා ගැනීමට හැකිවනු ඇත හෝ අපගේ "
+"පිටුව පසුව බලන්න, තේමාව හෝ දිගුව තිබීමට ඉඩ තිබේ, විකල්පයක් ලෙස, ඔබ සොයන දේ පවතින %(extensionStart)sදිගු%(extensionEnd)s හෝ %(themeStart)sතේමා%(themeEnd)s අතරින් සොයා ගැනීමට හැකිවනු ඇත හෝ අපගේ "
 "%(communityStart)sප්‍රජා සංසදය%(communityEnd)s ප්‍රයෝජනවත් දැයි බලන්න."
 
 #: src/amo/components/Errors/NotFound/index.js:78
