@@ -2529,11 +2529,11 @@ msgstr "Pa u zgjidhur cenimi, kjo shtojcë s’do të jepet për shkarkim nga ad
 
 #: src/amo/pages/Block/index.js:158
 msgid "%(addonName)s is restricted because it was deleted by the author(s)"
-msgstr ""
+msgstr "%(addonName)s është e kufizuar, ngaqë qe fshirë nga autori(ët)"
 
 #: src/amo/pages/Block/index.js:165
 msgid "This add-on is restricted because it was deleted by the author(s)"
-msgstr ""
+msgstr "Kjo shtesë është e kufizuar, ngaqë qe fshirë nga autori(ët)"
 
 #: src/amo/pages/Block/index.js:172
 msgid "%(addonName)s is restricted for violating Mozilla policies"
@@ -2557,7 +2557,7 @@ msgstr "Pse ndodhi kjo?"
 
 #: src/amo/pages/Block/index.js:212
 msgid "The version of this extension, theme, or plugin was deleted by the author(s) and has therefore been restricted by Mozilla."
-msgstr ""
+msgstr "Versioni i këtij zgjerimi, teme apo shtojce qe fshirë nga autori(ët) dhe ndaj është kufizuar nga Mozilla."
 
 #: src/amo/pages/Block/index.js:221
 msgid "This extension, theme, or plugin violates %(startLink)sMozilla's add-on policies%(endLink)s."
@@ -2569,13 +2569,15 @@ msgstr "Ç’do të thotë kjo?"
 
 #: src/amo/pages/Block/index.js:239
 msgid "Why does Mozilla restrict deleted add-ons?"
-msgstr ""
+msgstr "Pse i kufizon Mozilla shtesat e fshira?"
 
 #: src/amo/pages/Block/index.js:245
 msgid ""
 "When the author deletes their add-on, it's no longer maintained or updated, which could compromise Firefox security, stability, or performance. To prevent this, the add-on will be restricted from "
 "general use to protect Firefox users. For more information, please read %(supportStartLink)sthis support article%(supportEndLink)s."
 msgstr ""
+"Kur autori fshin shtesën e vet, ajo s’mirëmbahet apo përditësohet më, çka mund të komprometojë sigurinë e Firefox-it, qëndrueshmërinë apo funksionimin. Për ta parandaluar këtë, shtesa s’do të jepet "
+"për përdorim të përgjithshëm për të mbrojtur përdoruesit e Firefox-it. Për më tepër informacion, ju lutemi, lexoni %(supportStartLink)skëtë artikull asistence%(supportEndLink)s."
 
 #: src/amo/pages/Block/index.js:263
 msgid "How does Mozilla enforce its policies?"
