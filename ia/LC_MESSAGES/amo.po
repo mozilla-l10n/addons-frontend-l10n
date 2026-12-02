@@ -2344,7 +2344,7 @@ msgstr "Installa Mozilla VPN"
 
 #: src/amo/components/WrongPlatformWarning/index.js:52
 msgid "Add-ons are not compatible with Firefox for iOS. Try installing them on Firefox for desktop."
-msgstr "Le additivos non es compatibile con Firefox pro iOS. Proba installar lo sur Firefox pro scriptorio."
+msgstr "Le additivos non es compatibile con Firefox pro iOS. Tenta installar lo sur Firefox pro scriptorio."
 
 #: src/amo/i18n/utils.js:263
 msgid "%(localizedSize)s B"
