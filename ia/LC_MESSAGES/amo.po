@@ -3394,7 +3394,7 @@ msgstr "Installation abortate perque le additivo pare esser corrumpite."
 
 #: src/amo/utils/addons.js:39
 msgid "Installation failed. Please try again."
-msgstr "Installation fallite. Per favor reproba."
+msgstr "Installation fallite. Retenta."
 
 #: src/amo/utils/addons.js:41
 msgid "Download failed. Please check your connection."
