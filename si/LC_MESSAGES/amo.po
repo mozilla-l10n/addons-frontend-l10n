@@ -1913,15 +1913,15 @@ msgstr "සමාලෝචිත එක්කහු"
 
 #: src/amo/components/Search/index.js:180 src/amo/pages/LandingPage/index.js:132
 msgid "Trending extensions"
-msgstr "නැගී එන දිගු"
+msgstr "නැඟී එන දිගු"
 
 #: src/amo/components/Search/index.js:183 src/amo/pages/LandingPage/index.js:164
 msgid "Trending themes"
-msgstr "නැගී එන තේමා"
+msgstr "නැඟී එන තේමා"
 
 #: src/amo/components/Search/index.js:186
 msgid "Trending add-ons"
-msgstr "නැගී එන එක්කහු"
+msgstr "නැඟී එන එක්කහු"
 
 #: src/amo/components/Search/index.js:192 src/amo/pages/LandingPage/index.js:142
 msgid "Top rated extensions"
@@ -2708,7 +2708,7 @@ msgstr "සියලුම ඇන්‌ඩ්‍රොයිඩ් දිගු 
 
 #: src/amo/pages/Home/index.js:181 src/amo/pages/LandingPage/index.js:141
 msgid "See more trending extensions"
-msgstr "තවත් නැගී එන දිගු බලන්න"
+msgstr "තවත් නැඟී එන දිගු බලන්න"
 
 #: src/amo/pages/Home/index.js:199
 msgid "Change the way Firefox looks with themes."
@@ -2744,7 +2744,7 @@ msgstr "තවත් නිර්දේශිත තේමා බලන්න"
 
 #: src/amo/pages/LandingPage/index.js:172
 msgid "See more trending themes"
-msgstr "තවත් නැගී එන තේමා බලන්න"
+msgstr "තවත් නැඟී එන තේමා බලන්න"
 
 #: src/amo/pages/LandingPage/index.js:181
 msgid "See more top rated themes"
