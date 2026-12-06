@@ -61,17 +61,17 @@ msgstr "එක්කහු කේතය සමාලෝචනය"
 
 #: src/amo/components/AddonBadges/index.js:136
 msgid "%(average)s (%(count)s review)"
-msgstr ""
+msgstr "%(average)s (සමාලෝචන %(count)s)"
 
 #: src/amo/components/AddonBadges/index.js:140
 msgid "%(average)s (%(count)s reviews)"
-msgstr ""
+msgstr "%(average)s (සමාලෝචන %(count)s)"
 
 #: src/amo/components/AddonBadges/index.js:169
 msgid "%(count)s User"
 msgid_plural "%(count)s Users"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "පරිශීලකයින් %(count)s"
+msgstr[1] "පරිශීලකයින් %(count)s"
 
 #: src/amo/components/AddonBadges/index.js:176
 msgid "No Users"
@@ -742,11 +742,11 @@ msgstr "මෙම එක්කහුවෙහි කතුවරුන් එහ
 
 #: src/amo/components/CopyAddonId/index.js:39
 msgid "Add-on ID copied"
-msgstr ""
+msgstr "එක්කහු හැඳු. පිටපත් විය"
 
 #: src/amo/components/CopyAddonId/index.js:48
 msgid "Copy add-on ID"
-msgstr ""
+msgstr "එක්කහු හැඳු. පිටපතක්"
 
 #: src/amo/components/DismissibleTextForm/index.js:199
 msgid "Enter text."
@@ -973,7 +973,7 @@ msgstr "ස්ථාන දෙකම"
 
 #: src/amo/components/FeedbackForm/index.js:184
 msgid "Select type"
-msgstr ""
+msgstr "වර්ගය තෝරන්න"
 
 #: src/amo/components/FeedbackForm/index.js:185
 msgid "Animal welfare"
@@ -1321,7 +1321,7 @@ msgstr ""
 
 #: src/amo/components/FlagReviewMenu/index.js:70
 msgid "Spam"
-msgstr ""
+msgstr "ආයාචිත"
 
 #: src/amo/components/FlagReviewMenu/index.js:71
 msgid "Flagged as spam"
@@ -1369,15 +1369,15 @@ msgstr "සමාලෝචන මාර්ගෝපදේශය"
 
 #: src/amo/components/Footer/index.js:159
 msgid "Download"
-msgstr ""
+msgstr "බාගන්න"
 
 #: src/amo/components/Footer/index.js:223
 msgid "Latest Builds"
-msgstr ""
+msgstr "නවතම තැනීම්"
 
 #: src/amo/components/Footer/index.js:247
 msgid "Firefox for Business"
-msgstr ""
+msgstr "ව්‍යාපාර සඳහා ෆයර්ෆොක්ස්"
 
 #: src/amo/components/Footer/index.js:263
 msgid "Community"
@@ -1385,7 +1385,7 @@ msgstr "ප්‍රජාව"
 
 #: src/amo/components/Footer/index.js:293
 msgid "Follow"
-msgstr ""
+msgstr "අනුගමනය"
 
 #: src/amo/components/Footer/index.js:348
 msgid "Privacy"
@@ -1574,15 +1574,15 @@ msgstr "%(totalPages)s න් %(thisPage)s පිටුව"
 
 #: src/amo/components/PermissionsCard/index.js:102
 msgid "Optional permissions:"
-msgstr ""
+msgstr "විකල්ප අවසර:"
 
 #: src/amo/components/PermissionsCard/index.js:122
 msgid "Optional data collection, according to the developer:"
-msgstr ""
+msgstr "සංවර්ධකයාට අනුව, විකල්ප දත්ත රැස් කිරීම:"
 
 #: src/amo/components/PermissionsCard/index.js:77
 msgid "Data collection:"
-msgstr ""
+msgstr "දත්ත රැස් කිරීම:"
 
 #: src/amo/components/PermissionsCard/index.js:78
 msgid "Required data collection, according to the developer:"
@@ -1590,7 +1590,7 @@ msgstr ""
 
 #: src/amo/components/PermissionsCard/index.js:82
 msgid "Permissions and data"
-msgstr ""
+msgstr "අවසර හා දත්ත"
 
 #: src/amo/components/PermissionsCard/index.js:92
 msgid "Required permissions:"
@@ -2632,11 +2632,11 @@ msgstr "ඔබගේ එකතුවට එක් කිරීමට දිග�
 
 #: src/amo/pages/Collection/index.js:592
 msgid "Download and create Firefox collections to keep track of favorite extensions and themes. Explore the %(collectionName)s—%(collectionDescription)s."
-msgstr "ප්‍රියතම දිගු සහ තේමා පිළිබඳව අවධානයෙන් සිටීමට බාගත කර ෆයර්ෆොක්ස් එකතු සාදන්න. %(collectionName)s—%(collectionDescription)s ගවේශනය කරන්න."
+msgstr "ප්‍රියතම දිගු හා තේමා පිළිබඳව අවධානයෙන් සිටීමට ෆයර්ෆොක්ස් එකතු බාගන්න හෝ සාදන්න. %(collectionName)s—%(collectionDescription)s ගවේෂණය කරන්න."
 
 #: src/amo/pages/Collection/index.js:595
 msgid "Download and create Firefox collections to keep track of favorite extensions and themes. Explore the %(collectionName)s."
-msgstr "ප්‍රියතම දිගු සහ තේමා පිළිබඳව අවධානයෙන් සිටීමට බාගත කර ෆයර්ෆොක්ස් එකතු සාදන්න. %(collectionName)s ගවේශනය කරන්න."
+msgstr "ප්‍රියතම දිගු හා තේමා පිළිබඳව අවධානයෙන් සිටීමට ෆයර්ෆොක්ස් එකතු බාගන්න හෝ සාදන්න. %(collectionName)s ගවේෂණය කරන්න."
 
 #: src/amo/pages/CollectionFeedback/index.js:129
 msgid "Submit feedback or report a collection to Mozilla"
