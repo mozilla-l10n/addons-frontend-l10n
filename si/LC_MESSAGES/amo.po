@@ -2768,7 +2768,7 @@ msgstr "ෆයර්ෆොක්ස් වෙනස් කර එය ඔබග�
 
 #: src/amo/pages/LandingPage/index.js:274
 msgid "Explore all categories"
-msgstr "සියළුම ප්‍රවර්ග ගවේශනය"
+msgstr "සියළුම ප්‍රවර්ග ගවේෂණය"
 
 #: src/amo/pages/LanguageTools/index.js:118
 msgid "Available for your locale"
