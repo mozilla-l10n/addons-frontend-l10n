@@ -1694,11 +1694,11 @@ msgstr ""
 
 #: src/amo/components/PermissionsCard/permissions.js:67
 msgid "Bookmarks"
-msgstr ""
+msgstr "පොත්යොමු"
 
 #: src/amo/components/PermissionsCard/permissions.js:68
 msgid "Browsing activity"
-msgstr ""
+msgstr "පිරික්සුම් ක්‍රියාකාරකම"
 
 #: src/amo/components/PermissionsCard/permissions.js:69
 msgid "Financial and payment information"
@@ -2285,15 +2285,15 @@ msgstr ""
 
 #: src/amo/components/ThemePicker/index.js:91
 msgid "Light"
-msgstr ""
+msgstr "දීප්ත"
 
 #: src/amo/components/ThemePicker/index.js:92
 msgid "Dark"
-msgstr ""
+msgstr "අඳුරු"
 
 #: src/amo/components/ThemePicker/index.js:98
 msgid "Change theme"
-msgstr ""
+msgstr "තේමාව වෙනස් කරන්න"
 
 #: src/amo/components/UserCollection/index.js:46
 msgid "%(total)s add-on"
