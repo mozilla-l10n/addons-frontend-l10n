@@ -3397,7 +3397,7 @@ msgstr "იმუშავებს ვერსიასთან %(listOfAppli
 
 #: src/amo/utils/addons.js:35
 msgid "Installation aborted because the add-on appears to be corrupt."
-msgstr "ჩადგმა შეჩერდა, ვინაიდან ჩანს, რომ დამატება დაზიანებულია."
+msgstr "ჩადგმა შეჩერდა, ვინაიდან როგორც ჩანს, დამატება დაზიანებულია."
 
 #: src/amo/utils/addons.js:39
 msgid "Installation failed. Please try again."
