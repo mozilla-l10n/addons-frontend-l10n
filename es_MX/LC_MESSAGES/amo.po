@@ -1437,7 +1437,7 @@ msgstr "Para utilizar estos complementos, necesitarás %(downloadLinkStart)sdesc
 
 #: src/amo/components/GetFirefoxBanner/index.js:109
 msgid "To use Android extensions, you'll need %(downloadLinkStart)sFirefox for Android%(downloadLinkEnd)s."
-msgstr ""
+msgstr "Para usar extensiones de Android, necesitarás %(downloadLinkStart)sFirefox para Android%(downloadLinkEnd)s."
 
 #: src/amo/components/GetFirefoxButton/index.js:153
 msgid "Download Firefox and get the theme"
