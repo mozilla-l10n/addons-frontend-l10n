@@ -1128,7 +1128,7 @@ msgstr ""
 
 #: src/amo/components/FeedbackForm/index.js:376
 msgid "Online bullying/intimidation"
-msgstr ""
+msgstr "“Bullying”/frikësim në internet"
 
 #: src/amo/components/FeedbackForm/index.js:378
 msgid "Stalking"
