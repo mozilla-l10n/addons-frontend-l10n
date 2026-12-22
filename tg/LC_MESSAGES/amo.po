@@ -1360,11 +1360,11 @@ msgstr ""
 
 #: src/amo/components/Footer/index.js:159
 msgid "Download"
-msgstr ""
+msgstr "Боргирӣ кардан"
 
 #: src/amo/components/Footer/index.js:223
 msgid "Latest Builds"
-msgstr ""
+msgstr "Сохтҳои охирин"
 
 #: src/amo/components/Footer/index.js:247
 msgid "Firefox for Business"
@@ -1372,11 +1372,11 @@ msgstr ""
 
 #: src/amo/components/Footer/index.js:263
 msgid "Community"
-msgstr ""
+msgstr "Ҷомеа"
 
 #: src/amo/components/Footer/index.js:293
 msgid "Follow"
-msgstr ""
+msgstr "Обуна шавед"
 
 #: src/amo/components/Footer/index.js:348
 msgid "Privacy"
